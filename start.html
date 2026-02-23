@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jewelry</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Palpuja Sparkle💎</h1>
+    <p>Elegant • Traditional • Handmade with Love</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Discover Unique Handmade Jewelry</h1>
+    <button class="btn" onclick="scrollToProducts()">Shop Now</button>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Our jewelry is handcrafted using beads, silver, natural stones and traditional Himalayan designs.
+       Every piece is made with love and cultural inspiration.</p>
+</section>
+
+<section id="products">
+    <h2>Our Collection</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="stone necklace.webp"alt="stone necklace">
+            <h3>Stone Necklace</h3>
+            <p>$25</p>
+            <button onclick="addToCart('Stone Necklace - $25')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="silver ring.jpg" alt="silver ring">
+            <h3>Silver Ring</h3>
+            <p>$15</p>
+            <button onclick="addToCart('Silver Ring - $15')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="beaded bracelet.jpg" alt="beaded bracelet">
+            <h3>Beaded Bracelet</h3>
+            <p>$18</p>
+            <button onclick="addToCart('Beaded Bracelet - $18')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="Traditional Earrings.webp" alt="traditional earrings">
+            <h3>Traditional Earrings</h3>
+            <p>$12</p>
+            <button onclick="addToCart('Traditional Earrings - $12')">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div id="cart">
+        <h3>Shopping Cart 🛒</h3>
+        <ul id="cart-items"></ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <input type="text" id="name" placeholder="Your Name"><br>
+    <input type="email" id="email" placeholder="Your Email"><br>
+    <textarea id="message" placeholder="Your Message"></textarea><br>
+    <button class="btn" onclick="validateForm()">Send Message</button>
+</section>
+
+<footer>
+    <p>© 2026 Palpuja Sparkle|Made with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
